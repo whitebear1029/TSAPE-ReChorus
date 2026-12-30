@@ -1,0 +1,49 @@
+80	TSAPE --num_heads 1 --use_proj 0 --use_request_time 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 0
+30	SASRec --num_heads 1 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+65	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+80	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+80	TiSASRec --num_heads 1 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+30	SASRec --num_heads 1 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+65	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+80	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+80	TiSASRec --num_heads 1 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+65	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_pos 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 0
+65	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 0
+65	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 0
+65	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_se 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 0
+50	TSAPE --num_heads 1 --use_request_time 1 --encoder_init xavier --use_proj 0 --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 0
+50	TSAPE --num_heads 1 --use_request_time 0 --time_scale log --encoder_init xavier --use_proj 0 --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 0
+15	GRU4Rec --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 0
+12	SASRec --num_heads 1 --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 1
+50	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --time_scale log --encoder_init xavier --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 1
+50	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 1
+40	TiSASRec --num_heads 1 --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 1
+12	SASRec --num_heads 1 --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 2
+50	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --time_scale log --encoder_init xavier --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 2
+50	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 2
+40	TiSASRec --num_heads 1 --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 2
+65	TSAPE --num_heads 1 --use_proj 0 --use_request_time 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+30	TSAPE --num_heads 1 --use_proj 0 --use_interval 0 --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+65	TSAPE --num_heads 1 --use_proj 0 --use_request_time 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+30	TSAPE --num_heads 1 --use_proj 0 --use_interval 0 --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+45	GRU4Rec --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+15	GRU4Rec --dataset Grocery_and_Gourmet_Food --lr 1e-3 --random_seed 1
+45	GRU4Rec --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+15	GRU4Rec --dataset Grocery_and_Gourmet_Food --lr 1e-3 --random_seed 2
+55	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_se 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+55	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+55	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+55	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_pos 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+55	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_se 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+55	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+55	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+55	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_pos 0 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+60	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --use_pos 2 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 0
+60	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --use_pos 2 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 1
+60	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --use_pos 2 --time_scale log --encoder_init xavier --max_time 300 --dataset ML_1MTOPK --early_stop 5 --lr 1e-3 --random_seed 2
+35	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --time_scale log --encoder_init xavier --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 0
+35	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --use_pos 2 --time_scale log --encoder_init xavier --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 0
+35	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --time_scale log --encoder_init xavier --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 1
+35	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --use_pos 2 --time_scale log --encoder_init xavier --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 1
+35	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --time_scale log --encoder_init xavier --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 2
+35	TSAPE --num_heads 1 --use_proj 0 --use_request_time 1 --use_cnn 0 --use_se 0 --use_pos 2 --time_scale log --encoder_init xavier --dataset Grocery_and_Gourmet_Food --lr 1e-4 --random_seed 2
